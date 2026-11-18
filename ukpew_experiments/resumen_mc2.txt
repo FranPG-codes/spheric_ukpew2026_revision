@@ -1,0 +1,5 @@
+1000 amax(C<=17) 0.24 P(0.2) 0.9925 median Cmax at 0.2 8.0
+3000 amax(C<=17) 0.2 P(0.2) 0.9866666666666667 median Cmax at 0.2 10.0
+10000 amax(C<=17) 0.19 P(0.2) 0.91 median Cmax at 0.2 13.0
+30000 amax(C<=17) 0.17 P(0.2) 0.8 median Cmax at 0.2 14.5
+100000 amax(C<=17) 0.15 P(0.2) 0.49 median Cmax at 0.2 18.0

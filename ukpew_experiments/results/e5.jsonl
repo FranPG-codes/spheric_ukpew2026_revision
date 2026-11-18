@@ -1,0 +1,168 @@
+{"time_s": 0.007480098999621987, "status": "ok", "size": 6, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.005927715999860084, "status": "ok", "size": 16, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.011846750002405315, "status": "ok", "size": 18, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.012884621999546653, "status": "ok", "size": 18, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.028218842996466265, "status": "ok", "size": 38, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.127782602003208, "status": "ok", "size": 120, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.5073469370172461, "status": "ok", "size": 300, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 1.9028636510065553, "status": "ok", "size": 544, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.004169831999206508, "status": "ok", "size": 12, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.009634181998080749, "status": "ok", "size": 10, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.011398173000088718, "status": "ok", "size": 20, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.014075393994062324, "status": "ok", "size": 24, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0335174489991914, "status": "ok", "size": 48, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.09264118999544735, "status": "ok", "size": 80, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.4689280139937182, "status": "ok", "size": 246, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 1.6781400770105392, "status": "ok", "size": 624, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.006321105000097305, "status": "ok", "size": 8, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.007645380000212754, "status": "ok", "size": 12, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.01074713799971505, "status": "ok", "size": 32, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.015412118002132047, "status": "ok", "size": 22, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.03100128200094332, "status": "ok", "size": 54, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.08886813200206234, "status": "ok", "size": 86, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.5265495419907893, "status": "ok", "size": 230, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 1.8012816790032957, "status": "ok", "size": 540, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.004408341000271321, "status": "ok", "size": 2, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.002452704999996058, "status": "ok", "size": 2, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0023930770003062207, "status": "ok", "size": 2, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.004792673999872932, "status": "ok", "size": 2, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.004862490000050457, "status": "ok", "size": 2, "sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.005912363999414083, "status": "ok", "size": 2, "sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.01898268199965969, "status": "ok", "size": 4, "sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.031842933999541856, "status": "ok", "size": 2, "sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0022588889996768557, "status": "ok", "size": 2, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0024195670002882252, "status": "ok", "size": 2, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0026231009996990906, "status": "ok", "size": 2, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.003156009999656817, "status": "ok", "size": 2, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.004672684000070149, "status": "ok", "size": 2, "sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.008749605000048177, "status": "ok", "size": 2, "sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.01714485100001184, "status": "ok", "size": 2, "sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.031576478000715724, "status": "ok", "size": 2, "sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.00212001300042175, "status": "ok", "size": 2, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.002124730000105046, "status": "ok", "size": 2, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.002496293999683985, "status": "ok", "size": 2, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.0030804240004727035, "status": "ok", "size": 2, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.004125891000512638, "status": "ok", "size": 2, "sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.007055080999634811, "status": "ok", "size": 2, "sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.015353291000792524, "status": "ok", "size": 2, "sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.02594621700063726, "status": "ok", "size": 4, "sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.0005144160004419973, "status": "ok", "size": 23, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0004186770001979312, "status": "ok", "size": 38, "sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.000628140999651805, "status": "ok", "size": 49, "sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0008544749998691259, "status": "ok", "size": 59, "sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0029874689998905524, "status": "ok", "size": 119, "sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.01163938700028666, "status": "ok", "size": 260, "sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.06962175999979081, "status": "ok", "size": 650, "sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.29947055899992847, "status": "ok", "size": 1272, "sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 0}
+{"time_s": 0.0005925039995418047, "status": "ok", "size": 26, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.00041924100059986813, "status": "ok", "size": 35, "sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0007778849994792836, "status": "ok", "size": 50, "sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0010117020001416677, "status": "ok", "size": 62, "sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.0030837479998808703, "status": "ok", "size": 124, "sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.013030432999585173, "status": "ok", "size": 240, "sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.10549707699919963, "status": "ok", "size": 623, "sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.2948176039999453, "status": "ok", "size": 1312, "sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 1}
+{"time_s": 0.00023569000040879473, "status": "ok", "size": 24, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.0004493930000535329, "status": "ok", "size": 36, "sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.0007074189998093061, "status": "ok", "size": 56, "sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.0008552289991712314, "status": "ok", "size": 61, "sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.002740320999691903, "status": "ok", "size": 127, "sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.011419844000556623, "status": "ok", "size": 243, "sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.060046648000025016, "status": "ok", "size": 615, "sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.24051893799969548, "status": "ok", "size": 1270, "sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "1d", "seed": 2}
+{"time_s": 0.00491588699969725, "status": "ok", "size": 12, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.008788764002019889, "status": "ok", "size": 32, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.011716942000020936, "status": "ok", "size": 36, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.03357574799701979, "status": "ok", "size": 80, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.06169726200005243, "status": "ok", "size": 276, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.1502214060010374, "status": "ok", "size": 220, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.5475213590007115, "status": "ok", "size": 460, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 2.228037098013374, "status": "ok", "size": 1183, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.008844575997500215, "status": "ok", "size": 24, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.007441833998200309, "status": "ok", "size": 14, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.009978037999644584, "status": "ok", "size": 28, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.014256503998694825, "status": "ok", "size": 40, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.04721768499712198, "status": "ok", "size": 92, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.14894496599845297, "status": "ok", "size": 324, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.7757800939925801, "status": "ok", "size": 599, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 2.1985049900040394, "status": "ok", "size": 1330, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.003994545999375987, "status": "ok", "size": 12, "sim": "spheric", "N": 20, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.007821078998858866, "status": "ok", "size": 28, "sim": "spheric", "N": 30, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.014320079998469737, "status": "ok", "size": 24, "sim": "spheric", "N": 40, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.015134157000829873, "status": "ok", "size": 40, "sim": "spheric", "N": 50, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.029462198001056095, "status": "ok", "size": 64, "sim": "spheric", "N": 100, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.160909288005314, "status": "ok", "size": 720, "sim": "spheric", "N": 200, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.7381817939985922, "status": "ok", "size": 1499, "sim": "spheric", "N": 500, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 2.2415144110236724, "status": "ok", "size": 1406, "sim": "spheric", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.0017578910001248005, "status": "ok", "size": 4, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.0026139969995711, "status": "ok", "size": 8, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.0052046490000066115, "status": "ok", "size": 32, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.008832815999994637, "status": "ok", "size": 32, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "random", "seed": 0}
+{"sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "random", "seed": 0, "status": "timeout"}
+{"sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"time_s": 0.002287282999532181, "status": "ok", "size": 8, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.0032724900001994683, "status": "ok", "size": 8, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.005202766000365955, "status": "ok", "size": 16, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "random", "seed": 1}
+{"time_s": 0.2017011950001688, "status": "ok", "size": 128, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "random", "seed": 1}
+{"sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "random", "seed": 1, "status": "timeout"}
+{"sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"time_s": 0.00492488600048091, "status": "ok", "size": 4, "sim": "aer_mps", "N": 20, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.006186902999615995, "status": "ok", "size": 16, "sim": "aer_mps", "N": 30, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.004364522000287252, "status": "ok", "size": 16, "sim": "aer_mps", "N": 40, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 0.005870942999536055, "status": "ok", "size": 16, "sim": "aer_mps", "N": 50, "alpha": 0.2, "topology": "random", "seed": 2}
+{"sim": "aer_mps", "N": 100, "alpha": 0.2, "topology": "random", "seed": 2, "status": "timeout"}
+{"sim": "aer_mps", "N": 200, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 500, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "aer_mps", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"time_s": 0.0006667859997833148, "status": "ok", "size": 52, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "random", "seed": 0}
+{"time_s": 0.09166337100032251, "status": "ok", "size": 225, "sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "random", "seed": 0}
+{"sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "random", "seed": 0, "status": "timeout"}
+{"sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 0, "status": "skipped(timeout at smaller N)"}
+{"time_s": 0.0655816219996268, "status": "ok", "size": 77, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "random", "seed": 1}
+{"sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "random", "seed": 1, "status": "timeout"}
+{"sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 1, "status": "skipped(timeout at smaller N)"}
+{"time_s": 0.0018256240000482649, "status": "ok", "size": 52, "sim": "ddsim", "N": 20, "alpha": 0.2, "topology": "random", "seed": 2}
+{"time_s": 12.557885172999704, "status": "ok", "size": 436, "sim": "ddsim", "N": 30, "alpha": 0.2, "topology": "random", "seed": 2}
+{"sim": "ddsim", "N": 40, "alpha": 0.2, "topology": "random", "seed": 2, "status": "timeout"}
+{"sim": "ddsim", "N": 50, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 100, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 200, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 500, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"sim": "ddsim", "N": 1000, "alpha": 0.2, "topology": "random", "seed": 2, "status": "skipped(timeout at smaller N)"}
+{"status": "ok", "fidelity": 0.9999999999999998, "sim": "fid", "N": 12, "alpha": 0.2, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 1.0, "sim": "fid", "N": 12, "alpha": 0.2, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 1.0000000000000009, "sim": "fid", "N": 12, "alpha": 0.2, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 1.0, "sim": "fid", "N": 12, "alpha": 0.5, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 1.0000000000000009, "sim": "fid", "N": 12, "alpha": 0.5, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 1.0, "sim": "fid", "N": 12, "alpha": 0.5, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 1.0000000000000004, "sim": "fid", "N": 12, "alpha": 1.0, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 1.0000000000000009, "sim": "fid", "N": 12, "alpha": 1.0, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 0.9999999999999996, "sim": "fid", "N": 12, "alpha": 1.0, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 1.000000000000004, "sim": "fid", "N": 16, "alpha": 0.2, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 0.9999999999999987, "sim": "fid", "N": 16, "alpha": 0.2, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 1.0000000000000062, "sim": "fid", "N": 16, "alpha": 0.2, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 0.9999999999999993, "sim": "fid", "N": 16, "alpha": 0.5, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 0.9999999999999982, "sim": "fid", "N": 16, "alpha": 0.5, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 1.0000000000000013, "sim": "fid", "N": 16, "alpha": 0.5, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 1.0000000000000013, "sim": "fid", "N": 16, "alpha": 1.0, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 1.0000000000000044, "sim": "fid", "N": 16, "alpha": 1.0, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 1.0000000000000009, "sim": "fid", "N": 16, "alpha": 1.0, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 0.9999999999999947, "sim": "fid", "N": 20, "alpha": 0.2, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 0.9999999999999987, "sim": "fid", "N": 20, "alpha": 0.2, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 0.9999999999999907, "sim": "fid", "N": 20, "alpha": 0.2, "topology": "random", "seed": 2}
+{"status": "ok", "fidelity": 1.0000000000000009, "sim": "fid", "N": 20, "alpha": 0.5, "topology": "random", "seed": 0}
+{"status": "ok", "fidelity": 0.9999999999999911, "sim": "fid", "N": 20, "alpha": 0.5, "topology": "random", "seed": 1}
+{"status": "ok", "fidelity": 0.9999999999999938, "sim": "fid", "N": 20, "alpha": 0.5, "topology": "random", "seed": 2}

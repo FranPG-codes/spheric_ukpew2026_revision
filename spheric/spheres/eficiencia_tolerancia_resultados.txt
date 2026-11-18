@@ -1,0 +1,31 @@
+semilla 0 hecha
+semilla 1 hecha
+semilla 2 hecha
+semilla 3 hecha
+semilla 4 hecha
+semilla 5 hecha
+semilla 6 hecha
+semilla 7 hecha
+semilla 8 hecha
+semilla 9 hecha
+
+N = 12, 10 semillas, 32 puertas por circuito, tolerancia θ = 2 u/puerta, φ = θ·κ
+Casos correctos aceptados: 30/30
+  holgura θ doki-B : máx 1.00, mediana 0.41 (fracción de la tolerancia usada)
+  holgura φ doki-B : máx 0.39, mediana 0.07 (fracción de la tolerancia usada)
+  holgura θ doki-A : máx 0.73, mediana 0.47 (fracción de la tolerancia usada)
+  holgura φ doki-A : máx 0.33, mediana 0.10 (fracción de la tolerancia usada)
+  holgura θ A-B    : máx 0.59, mediana 0.23 (fracción de la tolerancia usada)
+  holgura φ A-B    : máx 0.21, mediana 0.07 (fracción de la tolerancia usada)
+Errores introducidos: detectados por el criterio de esferas / por el vector a 1e-6 (de n casos), cociente máx/mín
+  RY δ=1e-8     B: esferas 3/10, vector 0/10, observado/tolerancia 0.20–1.41
+  RY δ=1e-8     A: esferas 1/10, vector 0/10, observado/tolerancia 0.27–1.08
+  RY δ=1e-7     B: esferas 7/10, vector 0/10, observado/tolerancia 0.44–9.61
+  RY δ=1e-7     A: esferas 8/10, vector 0/10, observado/tolerancia 0.44–8.98
+  RY δ=1e-6     B: esferas 10/10, vector 0/10, observado/tolerancia 4.33–92.55
+  RY δ=1e-6     A: esferas 10/10, vector 0/10, observado/tolerancia 4.33–92.03
+  RY δ=1e-5     B: esferas 10/10, vector 0/10, observado/tolerancia 43.34–921.88
+  RY δ=1e-5     A: esferas 10/10, vector 0/10, observado/tolerancia 43.34–921.30
+  CNOT omitida  B: esferas 10/10, vector 10/10, observado/tolerancia 8923684.69–14650477.61
+  CNOT omitida  A: esferas 10/10, vector 10/10, observado/tolerancia 8923684.66–14650477.59
+Coste de la comprobación de esferas: 17 ms por par (mediana)

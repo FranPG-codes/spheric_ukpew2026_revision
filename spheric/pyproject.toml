@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spheric-qsimov"
+version = "0.3.0"
+description = "Simulador cuántico basado en el modelo de esferas de Bloch generalizado (núcleo Spheric para QSimov)"
+readme = "spheres/README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Fernando Cuartero et al. (ReTiCS / UCLM)" }]
+dependencies = [
+    "numpy>=1.21",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+# Para usar Spheric como núcleo de QSimov (QRegistry/QSystem/execute)
+qsimov = ["qsimov>=5.2", "doki-Mowstyl>=1.5.2"]
+
+[tool.setuptools]
+packages = ["spheres"]

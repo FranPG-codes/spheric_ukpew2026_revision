@@ -1,0 +1,3 @@
+config,fase,puertas_ry,time_s,time_total_s,entries,max_degree,largest_comp,n_comps,path_block,path_suffix,path_swap,bloque_max,status
+B,CNOT,0,26.027592239,26.027592239,181249,16,141,203,0,0,150,0,ok
+B,RY,1,1.3184452030000102,27.34603744200001,181249,16,141,203,0,1,0,4,inviable: Spheric: la puerta necesita un bloque de 141 qubits (límite SPHERIC_MAX_BLOCK=22)

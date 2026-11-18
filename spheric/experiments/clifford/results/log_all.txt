@@ -1,0 +1,99 @@
+1a n=4 k=1 hecho
+1a n=4 k=2 hecho
+1a n=4 k=4 hecho
+1a n=4 k=8 hecho
+1a n=6 k=1 hecho
+1a n=6 k=2 hecho
+1a n=6 k=4 hecho
+1a n=6 k=8 hecho
+1a n=8 k=1 hecho
+1a n=8 k=2 hecho
+1a n=8 k=4 hecho
+1a n=8 k=8 hecho
+1a n=10 k=1 hecho
+1a n=10 k=2 hecho
+1a n=10 k=4 hecho
+1a n=10 k=8 hecho
+1a n=12 k=1 hecho
+1a n=12 k=2 hecho
+1a n=12 k=4 hecho
+1a n=12 k=8 hecho
+1a n=14 k=1 hecho
+1a n=14 k=2 hecho
+1a n=14 k=4 hecho
+1a n=14 k=8 hecho
+1a n=16 k=1 hecho
+1a n=16 k=2 hecho
+1a n=16 k=4 hecho
+1a n=16 k=8 hecho
+1b ghz_cadena n=4  hecho
+1b ghz_estrella n=4  hecho
+1b cluster_1d n=4  hecho
+1b cluster_1d_permutado n=4  hecho
+1b pares_bell n=4  hecho
+1b ghz_cadena n=8  hecho
+1b ghz_estrella n=8  hecho
+1b cluster_1d n=8  hecho
+1b cluster_1d_permutado n=8  hecho
+1b pares_bell n=8  hecho
+1b ghz_cadena n=12  hecho
+1b ghz_estrella n=12  hecho
+1b cluster_1d n=12  hecho
+1b cluster_1d_permutado n=12  hecho
+1b pares_bell n=12  hecho
+1b ghz_cadena n=16  hecho
+1b ghz_estrella n=16  hecho
+1b cluster_1d n=16  hecho
+1b cluster_1d_permutado n=16  hecho
+1b pares_bell n=16  hecho
+1b ghz_cadena n=20  hecho
+1b ghz_estrella n=20  hecho
+1b cluster_1d n=20  hecho
+1b cluster_1d_permutado n=20  hecho
+1b pares_bell n=20  hecho
+1b cluster_2d n=4 2x2 hecho
+1b cluster_2d n=8 2x4 hecho
+1b cluster_2d n=9 3x3 hecho
+1b cluster_2d n=12 3x4 hecho
+1b cluster_2d n=16 4x4 hecho
+1b cluster_2d n=20 4x5 hecho
+1c aleatorio n=8 p=0.0 hecho
+1c aleatorio n=8 p=0.05 hecho
+1c aleatorio n=8 p=0.1 hecho
+1c aleatorio n=8 p=0.2 hecho
+1c aleatorio n=8 p=0.4 hecho
+1c aleatorio n=12 p=0.0 hecho
+1c aleatorio n=12 p=0.05 hecho
+1c aleatorio n=12 p=0.1 hecho
+1c aleatorio n=12 p=0.2 hecho
+1c aleatorio n=12 p=0.4 hecho
+1c aleatorio n=16 p=0.0 hecho
+1c aleatorio n=16 p=0.05 hecho
+1c aleatorio n=16 p=0.1 hecho
+1c aleatorio n=16 p=0.2 hecho
+1c aleatorio n=16 p=0.4 hecho
+1c repetición d=3 rondas=1 hecho
+1c repetición d=3 rondas=2 hecho
+1c repetición d=3 rondas=4 hecho
+1c repetición d=3 rondas=6 hecho
+1c repetición d=3 rondas=8 hecho
+1c repetición d=3 rondas=10 hecho
+1c repetición d=5 rondas=1 hecho
+1c repetición d=5 rondas=2 hecho
+1c repetición d=5 rondas=4 hecho
+1c repetición d=5 rondas=6 hecho
+1c repetición d=5 rondas=8 hecho
+1c repetición d=5 rondas=10 hecho
+1c repetición d=7 rondas=1 hecho
+1c repetición d=7 rondas=2 hecho
+1c repetición d=7 rondas=4 hecho
+1c repetición d=7 rondas=6 hecho
+1c repetición d=7 rondas=8 hecho
+1c repetición d=7 rondas=10 hecho
+1c repetición d=9 rondas=1 hecho
+1c repetición d=9 rondas=2 hecho
+1c repetición d=9 rondas=4 hecho
+1c repetición d=9 rondas=6 hecho
+1c repetición d=9 rondas=8 hecho
+1c repetición d=9 rondas=10 hecho
+terminado en 656.9 s

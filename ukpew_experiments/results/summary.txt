@@ -1,0 +1,67 @@
+== E12 ==
+(1000, 0.05) {'ok': 10} pred_ok 10 / 10 Cmax [3, 3, 3, 3, 4, 4, 4, 5, 5, 6] tmed_ok 0.4040576434972536
+(1000, 0.1) {'ok': 10} pred_ok 10 / 10 Cmax [4, 4, 4, 5, 5, 6, 6, 6, 8, 8] tmed_ok 0.9033704024998315
+(1000, 0.15) {'ok': 10} pred_ok 10 / 10 Cmax [5, 5, 6, 6, 6, 7, 8, 9, 9, 10] tmed_ok 1.571111740497372
+(1000, 0.2) {'ok': 10} pred_ok 10 / 10 Cmax [6, 6, 7, 8, 8, 9, 11, 11, 12, 13] tmed_ok 2.3113219059998755
+(1000, 0.25) {'ok': 10} pred_ok 10 / 10 Cmax [6, 9, 10, 11, 11, 11, 11, 13, 14, 15] tmed_ok 5.566036633500744
+(1000, 0.3) {'ok': 7, 'infeasible:entries': 3} pred_ok 7 / 10 Cmax [9, 13, 13, 14, 14, 14, 16, 18, 18, 20] tmed_ok 14.250997603997803
+(1000, 0.35) {'infeasible:entries': 8, 'ok': 1, 'oom': 1} pred_ok 1 / 10 Cmax [13, 17, 18, 19, 20, 21, 21, 23, 25, 27] tmed_ok 27.971471737998854
+(1000, 0.4) {'infeasible:entries': 8, 'ok': 1, 'oom': 1} pred_ok 1 / 10 Cmax [14, 23, 23, 25, 28, 28, 32, 33, 37, 57] tmed_ok 59.81488812000998
+(1000, 0.45) {'infeasible:entries': 9, 'oom': 1} pred_ok 0 / 10 Cmax [27, 34, 34, 36, 38, 39, 40, 42, 43, 64] tmed_ok None
+(3000, 0.1) {'ok': 5} pred_ok 5 / 5 Cmax [5, 5, 5, 5, 9] tmed_ok 7.558860199006176
+(3000, 0.15) {'ok': 5} pred_ok 5 / 5 Cmax [7, 7, 7, 8, 11] tmed_ok 13.698373663999519
+(3000, 0.2) {'ok': 5} pred_ok 5 / 5 Cmax [8, 9, 10, 10, 12] tmed_ok 23.17306139800462
+(3000, 0.25) {'infeasible:entries': 1, 'ok': 3, 'oom': 1} pred_ok 3 / 5 Cmax [11, 12, 16, 19, 22] tmed_ok 43.69908340000052
+(3000, 0.3) {'infeasible:entries': 2, 'ok': 1, 'timeout': 1, 'oom': 1} pred_ok 1 / 5 Cmax [16, 19, 20, 24, 32] tmed_ok 193.0700309990093
+(3000, 0.35) {'infeasible:entries': 3, 'timeout': 1, 'oom': 1} pred_ok 0 / 5 Cmax [24, 29, 35, 37, 40] tmed_ok None
+(3000, 0.4) {'infeasible:entries': 3, 'timeout': 1, 'oom': 1} pred_ok 0 / 5 Cmax [27, 34, 45, 49, 57] tmed_ok None
+Counter({(True, 'ok'): 78, (False, 'infeasible:entries'): 37, (False, 'oom'): 7, (False, 'timeout'): 3})
+entries rel err max 0.02384723688841957 cmax equal True 78
+== E3 ==
+0.1 500 0 ok 0.2 x 0.0 sw 0.1 blk 0.1 suf 0.0 rz 0.88 ms E 180 C 4 rss 71
+0.1 500 1 ok 0.2 x 0.0 sw 0.1 blk 0.1 suf 0.0 rz 0.97 ms E 148 C 4 rss 71
+0.1 500 2 ok 0.3 x 0.0 sw 0.2 blk 0.1 suf 0.0 rz 1.02 ms E 204 C 5 rss 71
+0.1 1000 0 ok 1.1 x 0.1 sw 0.7 blk 0.2 suf 0.0 rz 2.54 ms E 292 C 4 rss 72
+0.1 1000 1 ok 1.0 x 0.1 sw 0.7 blk 0.2 suf 0.0 rz 2.15 ms E 296 C 4 rss 72
+0.1 1000 2 ok 0.9 x 0.1 sw 0.6 blk 0.2 suf 0.0 rz 1.57 ms E 328 C 5 rss 72
+0.1 2000 0 ok 3.9 x 0.4 sw 2.7 blk 0.8 suf 0.0 rz 4.71 ms E 1023 C 8 rss 75
+0.1 2000 1 ok 3.5 x 0.5 sw 2.3 blk 0.7 suf 0.0 rz 4.29 ms E 796 C 6 rss 74
+0.1 2000 2 ok 3.8 x 0.5 sw 2.6 blk 0.7 suf 0.0 rz 4.22 ms E 832 C 6 rss 74
+0.1 5000 0 ok 22.9 x 2.5 sw 16.8 blk 3.6 suf 0.0 rz 8.23 ms E 1943 C 8 rss 82
+0.1 5000 1 ok 21.6 x 2.9 sw 15.0 blk 3.6 suf 0.0 rz 11.48 ms E 1843 C 7 rss 82
+0.1 5000 2 ok 21.3 x 2.8 sw 15.0 blk 3.5 suf 0.0 rz 9.3 ms E 1955 C 7 rss 82
+0.1 10000 0 ok 159.2 x 21.2 sw 114.3 blk 23.8 suf 0.0 rz 47.37 ms E 3433 C 6 rss 93
+0.1 10000 1 ok 164.7 x 20.1 sw 120.7 blk 23.9 suf 0.0 rz 48.83 ms E 3511 C 7 rss 93
+0.1 10000 2 ok 168.1 x 23.2 sw 120.2 blk 24.7 suf 0.0 rz 20.14 ms E 3180 C 6 rss 92
+0.2 500 0 ok 0.5 x 0.1 sw 0.3 blk 0.2 suf 0.0 rz 1.32 ms E 460 C 5 rss 71
+0.2 500 1 ok 0.6 x 0.1 sw 0.4 blk 0.2 suf 0.0 rz 1.66 ms E 599 C 6 rss 71
+0.2 500 2 ok 0.7 x 0.1 sw 0.4 blk 0.3 suf 0.0 rz 1.55 ms E 1499 C 9 rss 73
+0.2 1000 0 ok 2.3 x 0.3 sw 1.4 blk 0.6 suf 0.0 rz 3.32 ms E 1183 C 6 rss 73
+0.2 1000 1 ok 2.4 x 0.2 sw 1.5 blk 0.6 suf 0.0 rz 2.95 ms E 1330 C 7 rss 73
+0.2 1000 2 ok 2.4 x 0.3 sw 1.4 blk 0.7 suf 0.0 rz 2.42 ms E 1406 C 8 rss 73
+0.2 2000 0 ok 12.1 x 1.1 sw 7.2 blk 3.8 suf 0.0 rz 10.57 ms E 8948 C 11 rss 88
+0.2 2000 1 ok 9.2 x 1.1 sw 5.8 blk 2.3 suf 0.0 rz 6.78 ms E 4215 C 9 rss 79
+0.2 2000 2 ok 11.9 x 1.2 sw 7.0 blk 3.7 suf 0.0 rz 11.35 ms E 11877 C 12 rss 96
+0.2 5000 0 ok 67.1 x 6.9 sw 43.2 blk 16.9 suf 0.0 rz 18.17 ms E 11289 C 10 rss 95
+0.2 5000 1 ok 86.3 x 7.6 sw 51.2 blk 27.5 suf 0.0 rz 29.86 ms E 28225 C 12 rss 131
+0.2 5000 2 ok 142.7 x 12.1 sw 68.7 blk 62.0 suf 0.0 rz 56.56 ms E 50611 C 14 rss 187
+0.2 10000 0 ok 333.8 x 40.1 sw 221.7 blk 72.0 suf 0.0 rz 69.8 ms E 40223 C 13 rss 157
+0.2 10000 1 ok 250.5 x 26.4 sw 173.2 blk 50.9 suf 0.0 rz 43.96 ms E 20973 C 11 rss 116
+0.2 10000 2 ok 375.3 x 34.2 sw 223.3 blk 117.9 suf 0.0 rz 99.46 ms E 73180 C 13 rss 234
+== E4 ==
+('CH', 0.1) Counter({'ok': 5}) time med 0.35 E med 296.0 C [4, 4, 5, 6, 4] [4, 4, 5, 6, 4] paths {'diagonal': 0, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 22, 'bloque': 1478}
+('CH', 0.2) Counter({'ok': 5}) time med 0.84 E med 1329.0 C [6, 7, 8, 11, 6] [6, 7, 8, 11, 6] paths {'diagonal': 0, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 85, 'bloque': 2915}
+('CH', 0.3) Counter({'ok': 5}) time med 9.42 E med 23753.0 C [13, 14, 13, 9, 14] [13, 14, 13, 9, 14] paths {'diagonal': 0, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 180, 'bloque': 4320}
+('CX', 0.1) Counter({'ok': 5}) time med 0.91 E med 296.0 C [4, 4, 5, 6, 4] [4, 4, 5, 6, 4] paths {'diagonal': 0, 'x_controlada': 258, 'intercambio': 242, 'sufijo': 0, 'bloque': 1000}
+('CX', 0.2) Counter({'ok': 5}) time med 2.13 E med 1330.0 C [7, 6, 8, 11, 6] [7, 6, 8, 11, 6] paths {'diagonal': 0, 'x_controlada': 533, 'intercambio': 467, 'sufijo': 0, 'bloque': 2000}
+('CX', 0.3) Counter({'ok': 5}) time med 13.98 E med 23753.0 C [13, 14, 13, 9, 14] [13, 14, 13, 9, 14] paths {'diagonal': 0, 'x_controlada': 780, 'intercambio': 720, 'sufijo': 0, 'bloque': 3000}
+('CZ', 0.1) Counter({'ok': 5}) time med 0.36 E med 296.0 C [4, 4, 5, 6, 4] [4, 4, 5, 6, 4] paths {'diagonal': 500, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 22, 'bloque': 978}
+('CZ', 0.2) Counter({'ok': 5}) time med 1.03 E med 1330.0 C [6, 7, 8, 11, 6] [6, 7, 8, 11, 6] paths {'diagonal': 1000, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 74, 'bloque': 1926}
+('CZ', 0.3) Counter({'ok': 5}) time med 7.93 E med 23753.0 C [13, 14, 13, 14, 9] [13, 14, 13, 14, 9] paths {'diagonal': 1500, 'x_controlada': 0, 'intercambio': 0, 'sufijo': 160, 'bloque': 2840}
+== E6 ==
+3000 0 ok 61.8 4576 2.6332525426808873e-08 2.4869607347541714e-07 8
+3000 1 ok 65.1 6448 1.2581095481697572e-07 8.309374690237467e-07 10
+3000 2 ok 59.7 5210 1.4629180792671597e-07 9.163718848529488e-06 9
+1000 0 ok 5.5 954 6.729423164628934e-08 1.2727387289624288e-07 6
+1000 1 ok 5.9 1064 1.0240426554870117e-08 1.0679301978650265e-07 7
+1000 2 ok 5.5 1135 4.388754237801479e-09 5.559088701215206e-08 8

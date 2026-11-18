@@ -1,0 +1,173 @@
+1d spheric 0 20 ok 0.007 6
+1d spheric 0 30 ok 0.006 16
+1d spheric 0 40 ok 0.012 18
+1d spheric 0 50 ok 0.013 18
+1d spheric 0 100 ok 0.028 38
+1d spheric 0 200 ok 0.128 120
+1d spheric 0 500 ok 0.507 300
+1d spheric 0 1000 ok 1.903 544
+1d spheric 1 20 ok 0.004 12
+1d spheric 1 30 ok 0.01 10
+1d spheric 1 40 ok 0.011 20
+1d spheric 1 50 ok 0.014 24
+1d spheric 1 100 ok 0.034 48
+1d spheric 1 200 ok 0.093 80
+1d spheric 1 500 ok 0.469 246
+1d spheric 1 1000 ok 1.678 624
+1d spheric 2 20 ok 0.006 8
+1d spheric 2 30 ok 0.008 12
+1d spheric 2 40 ok 0.011 32
+1d spheric 2 50 ok 0.015 22
+1d spheric 2 100 ok 0.031 54
+1d spheric 2 200 ok 0.089 86
+1d spheric 2 500 ok 0.527 230
+1d spheric 2 1000 ok 1.801 540
+1d aer_mps 0 20 ok 0.004 2
+1d aer_mps 0 30 ok 0.002 2
+1d aer_mps 0 40 ok 0.002 2
+1d aer_mps 0 50 ok 0.005 2
+1d aer_mps 0 100 ok 0.005 2
+1d aer_mps 0 200 ok 0.006 2
+1d aer_mps 0 500 ok 0.019 4
+1d aer_mps 0 1000 ok 0.032 2
+1d aer_mps 1 20 ok 0.002 2
+1d aer_mps 1 30 ok 0.002 2
+1d aer_mps 1 40 ok 0.003 2
+1d aer_mps 1 50 ok 0.003 2
+1d aer_mps 1 100 ok 0.005 2
+1d aer_mps 1 200 ok 0.009 2
+1d aer_mps 1 500 ok 0.017 2
+1d aer_mps 1 1000 ok 0.032 2
+1d aer_mps 2 20 ok 0.002 2
+1d aer_mps 2 30 ok 0.002 2
+1d aer_mps 2 40 ok 0.002 2
+1d aer_mps 2 50 ok 0.003 2
+1d aer_mps 2 100 ok 0.004 2
+1d aer_mps 2 200 ok 0.007 2
+1d aer_mps 2 500 ok 0.015 2
+1d aer_mps 2 1000 ok 0.026 4
+1d ddsim 0 20 ok 0.001 23
+1d ddsim 0 30 ok 0.0 38
+1d ddsim 0 40 ok 0.001 49
+1d ddsim 0 50 ok 0.001 59
+1d ddsim 0 100 ok 0.003 119
+1d ddsim 0 200 ok 0.012 260
+1d ddsim 0 500 ok 0.07 650
+1d ddsim 0 1000 ok 0.299 1272
+1d ddsim 1 20 ok 0.001 26
+1d ddsim 1 30 ok 0.0 35
+1d ddsim 1 40 ok 0.001 50
+1d ddsim 1 50 ok 0.001 62
+1d ddsim 1 100 ok 0.003 124
+1d ddsim 1 200 ok 0.013 240
+1d ddsim 1 500 ok 0.105 623
+1d ddsim 1 1000 ok 0.295 1312
+1d ddsim 2 20 ok 0.0 24
+1d ddsim 2 30 ok 0.0 36
+1d ddsim 2 40 ok 0.001 56
+1d ddsim 2 50 ok 0.001 61
+1d ddsim 2 100 ok 0.003 127
+1d ddsim 2 200 ok 0.011 243
+1d ddsim 2 500 ok 0.06 615
+1d ddsim 2 1000 ok 0.241 1270
+random spheric 0 20 ok 0.005 12
+random spheric 0 30 ok 0.009 32
+random spheric 0 40 ok 0.012 36
+random spheric 0 50 ok 0.034 80
+random spheric 0 100 ok 0.062 276
+random spheric 0 200 ok 0.15 220
+random spheric 0 500 ok 0.548 460
+random spheric 0 1000 ok 2.228 1183
+random spheric 1 20 ok 0.009 24
+random spheric 1 30 ok 0.007 14
+random spheric 1 40 ok 0.01 28
+random spheric 1 50 ok 0.014 40
+random spheric 1 100 ok 0.047 92
+random spheric 1 200 ok 0.149 324
+random spheric 1 500 ok 0.776 599
+random spheric 1 1000 ok 2.199 1330
+random spheric 2 20 ok 0.004 12
+random spheric 2 30 ok 0.008 28
+random spheric 2 40 ok 0.014 24
+random spheric 2 50 ok 0.015 40
+random spheric 2 100 ok 0.029 64
+random spheric 2 200 ok 0.161 720
+random spheric 2 500 ok 0.738 1499
+random spheric 2 1000 ok 2.242 1406
+random aer_mps 0 20 ok 0.002 4
+random aer_mps 0 30 ok 0.003 8
+random aer_mps 0 40 ok 0.005 32
+random aer_mps 0 50 ok 0.009 32
+random aer_mps 0 100 timeout -1 None
+random aer_mps 0 200 skipped(timeout at smaller N) -1 None
+random aer_mps 0 500 skipped(timeout at smaller N) -1 None
+random aer_mps 0 1000 skipped(timeout at smaller N) -1 None
+random aer_mps 1 20 ok 0.002 8
+random aer_mps 1 30 ok 0.003 8
+random aer_mps 1 40 ok 0.005 16
+random aer_mps 1 50 ok 0.202 128
+random aer_mps 1 100 timeout -1 None
+random aer_mps 1 200 skipped(timeout at smaller N) -1 None
+random aer_mps 1 500 skipped(timeout at smaller N) -1 None
+random aer_mps 1 1000 skipped(timeout at smaller N) -1 None
+random aer_mps 2 20 ok 0.005 4
+random aer_mps 2 30 ok 0.006 16
+random aer_mps 2 40 ok 0.004 16
+random aer_mps 2 50 ok 0.006 16
+random aer_mps 2 100 timeout -1 None
+random aer_mps 2 200 skipped(timeout at smaller N) -1 None
+random aer_mps 2 500 skipped(timeout at smaller N) -1 None
+random aer_mps 2 1000 skipped(timeout at smaller N) -1 None
+random ddsim 0 20 ok 0.001 52
+random ddsim 0 30 ok 0.092 225
+random ddsim 0 40 timeout -1 None
+random ddsim 0 50 skipped(timeout at smaller N) -1 None
+random ddsim 0 100 skipped(timeout at smaller N) -1 None
+random ddsim 0 200 skipped(timeout at smaller N) -1 None
+random ddsim 0 500 skipped(timeout at smaller N) -1 None
+random ddsim 0 1000 skipped(timeout at smaller N) -1 None
+random ddsim 1 20 ok 0.066 77
+random ddsim 1 30 timeout -1 None
+random ddsim 1 40 skipped(timeout at smaller N) -1 None
+random ddsim 1 50 skipped(timeout at smaller N) -1 None
+random ddsim 1 100 skipped(timeout at smaller N) -1 None
+random ddsim 1 200 skipped(timeout at smaller N) -1 None
+random ddsim 1 500 skipped(timeout at smaller N) -1 None
+random ddsim 1 1000 skipped(timeout at smaller N) -1 None
+random ddsim 2 20 ok 0.002 52
+random ddsim 2 30 ok 12.558 436
+random ddsim 2 40 timeout -1 None
+random ddsim 2 50 skipped(timeout at smaller N) -1 None
+random ddsim 2 100 skipped(timeout at smaller N) -1 None
+random ddsim 2 200 skipped(timeout at smaller N) -1 None
+random ddsim 2 500 skipped(timeout at smaller N) -1 None
+random ddsim 2 1000 skipped(timeout at smaller N) -1 None
+fid 12 0.2 0 0.9999999999999998
+fid 12 0.2 1 1.0
+fid 12 0.2 2 1.0000000000000009
+fid 12 0.5 0 1.0
+fid 12 0.5 1 1.0000000000000009
+fid 12 0.5 2 1.0
+fid 12 1.0 0 1.0000000000000004
+fid 12 1.0 1 1.0000000000000009
+fid 12 1.0 2 0.9999999999999996
+fid 16 0.2 0 1.000000000000004
+fid 16 0.2 1 0.9999999999999987
+fid 16 0.2 2 1.0000000000000062
+fid 16 0.5 0 0.9999999999999993
+fid 16 0.5 1 0.9999999999999982
+fid 16 0.5 2 1.0000000000000013
+fid 16 1.0 0 1.0000000000000013
+fid 16 1.0 1 1.0000000000000044
+fid 16 1.0 2 1.0000000000000009
+fid 20 0.2 0 0.9999999999999947
+fid 20 0.2 1 0.9999999999999987
+fid 20 0.2 2 0.9999999999999907
+fid 20 0.5 0 1.0000000000000009
+fid 20 0.5 1 0.9999999999999911
+fid 20 0.5 2 0.9999999999999938
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/b6e5d244-791c-5797-b9e5-64493520c53e/scratchpad/exp/e5.py", line 29, in <module>
+    d = json.loads(r.stdout.strip().splitlines()[-1])
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+IndexError: list index out of range
