@@ -1,36 +1,36 @@
-# Spheric QSimov — paquete de revisión del artículo UKPEW 2026
+# Spheric QSimov — UKPEW 2026 Revision Package
 
 *Performance of a Sphere-Based Quantum Simulator on Sparsely Entangled Circuits*
 
-Contiene todo lo necesario para instalar el simulador, ejecutar sus tests y reproducir los experimentos y figuras del artículo.
+Everything needed to install the simulator, run its test suite, and reproduce the experiments and figures from the paper.
 
 ```
 spheric_ukpew2026_revision/
-├── README.md               este archivo
-├── requirements.txt        versiones exactas usadas
-├── spheric/                paquete spheric-qsimov 0.3.0 (núcleo, tests y experimentos Clifford anteriores)
+├── README.md               this file
+├── requirements.txt        exact package versions used
+├── spheric/                spheric-qsimov 0.3.0 package (core engine, tests, and earlier Clifford experiments)
 │   ├── pyproject.toml
-│   └── spheres/            motor (_engine, _native, _swap, _simplify, qsimov_core, …) y test_*.py
-├── ukpew_experiments/      scripts de los experimentos E1–E6 del artículo
-│   └── results/            datos brutos, registros, resumen y figuras obtenidas
-└── paper/                  fuente LaTeX del borrador y PDF compilado
+│   └── spheres/            simulator engine (_engine, _native, _swap, _simplify, qsimov_core, …) and test_*.py
+├── ukpew_experiments/      scripts for experiments E1–E6 in the paper
+│   └── results/            raw data, logs, summaries, and generated figures
+└── paper/                  LaTeX source of the draft and compiled PDF
 ```
 
-## 1. Instalación
+## 1. Installation
 
-Probado con Python 3.13 en Linux (VM de 2 núcleos Intel Xeon 2,1 GHz, 7 GB RAM).
+Tested with Python 3.13 on Linux (2-core Intel Xeon 2.1 GHz VM, 7 GB RAM).
 
 ```bash
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-pip install ./spheric            # instala el paquete «spheres»
+pip install ./spheric            # installs the "spheres" package
 ```
 
-`pyproject.toml` declara `qsimov>=5.2` como dependencia opcional, pero la última versión disponible en PyPI al ejecutar fue la 5.1.3, con la que pasan los tests de `qsimov_core`.
+`pyproject.toml` lists `qsimov>=5.2` as an optional dependency, though the latest version available on PyPI at the time of execution was 5.1.3, which passes the `qsimov_core` tests.
 
-## 2. Tests del motor
+## 2. Engine Tests
 
-Hay dos tipos de tests: los compatibles con pytest y los que se ejecutan como script (imprimen su propio resumen). Desde `spheric/`:
+There are two sets of tests: those compatible with `pytest` and standalone scripts that print their own summaries. From `spheric/`:
 
 ```bash
 cd spheric
@@ -42,9 +42,9 @@ for t in test_exact_Nq test_engine_ref test_native test_swap test_cnot_aleatorio
 done
 ```
 
-Resultado en la ejecución de referencia (5–7 nov 2026):
+Results from the reference run (Nov 5–7, 2026):
 
-| Test | Modo | Resultado |
+| Test | Mode | Result |
 |---|---|---|
 | test_cnot | pytest | 3/3 OK |
 | test_collapse | pytest | 5/5 OK |
@@ -53,60 +53,60 @@ Resultado en la ejecución de referencia (5–7 nov 2026):
 | test_measure | pytest | 14/14 OK |
 | test_qsimov_core | pytest | 3/3 OK |
 | test_sector_sign | pytest | 10/10 OK |
-| test_exact_Nq | script | TODOS OK (con pytest da 8 OK y 1 error de recolección: una función auxiliar con nombre `test_…` que recibe parámetros) |
+| test_exact_Nq | script | ALL OK (under pytest: 8 passed and 1 collection error due to a helper function named `test_…` that takes arguments) |
 | test_engine_ref | script | 600/600 OK |
-| test_native | script | 400/400 OK (error máx 1,9·10⁻⁹) |
+| test_native | script | 400/400 OK (max error 1.9 × 10⁻⁹) |
 | test_swap | script | 300/300 OK |
-| test_cnot_aleatorio | script | 5/5 semillas OK |
-| test_cnot_ry | script | **Atención:** el vector de estado coincide con doki (error ≤ 7·10⁻¹⁰), pero la comparación de ángulos de las esferas marca FALLO por superar la tolerancia (Δθ 136–281 unidades frente a 80–160). Además tarda más de 4 min por semilla (N = 20, ~2,6·10⁵ entradas). Se interrumpió tras la primera semilla. |
+| test_cnot_aleatorio | script | 5/5 seeds OK |
+| test_cnot_ry | script | **Warning:** the state vector matches `doki` (error ≤ 7 × 10⁻¹⁰), but the sphere angle check reports FAIL due to exceeding the tolerance (Δθ 136–281 units vs. 80–160). It also takes over 4 min per seed (N = 20, ~2.6 × 10⁵ entries) and was stopped after the first seed. |
 
-El caso de `test_cnot_ry` debe revisarse: el estado es correcto, pero la forma normal obtenida no coincide con la de referencia dentro de la tolerancia, lo que apunta a una diferencia en la elección de valores canónicos en sectores de probabilidad nula o a una tolerancia demasiado estricta para ~2,6·10⁵ entradas.
+`test_cnot_ry` needs further inspection: the underlying quantum state is exact, but the resulting normal form deviates from the reference beyond tolerance. This likely points to a difference in canonical value choices within zero-probability sectors or an overly tight tolerance for ~2.6 × 10⁵ entries.
 
-## 3. Experimentos del artículo (sección 5)
+## 3. Paper Experiments (Section 5)
 
-Todos los experimentos usan la **opción B** (configuración por defecto, `SPHERIC_SWAP_H=0`; `rp.py` lo fija y lo comprueba). Ejecutar desde `ukpew_experiments/`. Cada ejecución corre en un proceso nuevo con semilla fija.
+All experiments use **Option B** (default configuration, `SPHERIC_SWAP_H=0`; `rp.py` enforces and verifies this). Run all commands from `ukpew_experiments/`. Each run executes in a fresh process with a fixed seed.
 
-| Script | Qué hace | Tiempo aprox. (2 núcleos) |
+| Script | Description | Approx. time (2 cores) |
 |---|---|---|
-| `rp.py` | Generador de circuitos RP(N, α, G, τ) y ejecución de uno: `python rp.py '{"N":1000,"alpha":0.2,"seed":0}'` | segundos–minutos |
-| `driver.py` | Lanza E1/E2 (barrido), E3 (escalado), E4 (tipo de puerta) y E6 (inverso), 2 procesos en paralelo → `results.jsonl` | ~75 min |
-| `cmp.py`, `e5.py` | E5: comparación con Qiskit Aer MPS y MQT DDSIM (1D y pares aleatorios, timeout 60 s) y fidelidad frente a Aer (N ≤ 20) → `e5.jsonl` | ~25 min |
-| `mc.py` | Monte Carlo del modelo: curvas de viabilidad (fig. 1a) y criterio de entradas → `mc.json` | ~10 min |
-| `mc2.py` | Monte Carlo de la tabla 2 (α_max con C_max ≤ 17) | ~10 min |
-| `analyze.py` | Resumen de todos los resultados (incluye la predicción por instancia de E2) | ~1 min |
-| `figs.py` | Figuras 1 y 2 del artículo (`fig_model.pdf`, `fig_scaling.pdf`) | ~1 min |
-| `inv.py` | Magnitud de las entradas residuales tras circuito + inverso: `python inv.py 1000 0` | ~10 s |
+| `rp.py` | RP(N, α, G, τ) circuit generator and single-instance runner: `python rp.py '{"N":1000,"alpha":0.2,"seed":0}'` | seconds–minutes |
+| `driver.py` | Runs E1/E2 (parameter sweep), E3 (scaling), E4 (gate type), and E6 (inverse) across 2 parallel workers → `results.jsonl` | ~75 min |
+| `cmp.py`, `e5.py` | E5: benchmark against Qiskit Aer MPS and MQT DDSIM (1D and random pairs, 60 s timeout) and fidelity check vs. Aer (N ≤ 20) → `e5.jsonl` | ~25 min |
+| `mc.py` | Model Monte Carlo: feasibility curves (Fig. 1a) and entry-count criterion → `mc.json` | ~10 min |
+| `mc2.py` | Monte Carlo for Table 2 (α_max with C_max ≤ 17) | ~10 min |
+| `analyze.py` | Summary of all results (including per-instance predictions for E2) | ~1 min |
+| `figs.py` | Paper Figures 1 and 2 (`fig_model.pdf`, `fig_scaling.pdf`) | ~1 min |
+| `inv.py` | Magnitude of residual entries after circuit + inverse: `python inv.py 1000 0` | ~10 s |
 
-**Importante:** `driver.py` continúa ejecuciones previas (salta las que ya están en `results.jsonl` del directorio actual). Para reproducir desde cero, ejecutar en un directorio sin `results.jsonl`. Los resultados obtenidos están en `results/`; para regenerar figuras y resumen sin repetir los experimentos, copiar `results/results.jsonl`, `results/e5.jsonl` y `results/mc.json` al directorio de los scripts y ejecutar `analyze.py` y `figs.py`.
+**Important:** `driver.py` resumes previous runs by skipping instances already recorded in `results.jsonl` in the working directory. To run from scratch, execute it in a directory without `results.jsonl`. Reference outputs are stored in `results/`; to regenerate the figures and summary without re-running the benchmarks, copy `results/results.jsonl`, `results/e5.jsonl`, and `results/mc.json` into `ukpew_experiments/` and run `analyze.py` and `figs.py`.
 
-Orden recomendado para reproducir todo:
+Recommended execution order:
 
 ```bash
 cd ukpew_experiments
 python driver.py          # E1–E4, E6
 python e5.py              # E5
-python mc.py              # curvas del modelo
-python mc2.py             # tabla 2
+python mc.py              # model curves
+python mc2.py             # Table 2
 python analyze.py > summary.txt
 python figs.py
 ```
 
-Notas:
+Notes:
 
-- Siete ejecuciones de E1/E2 terminaron por falta de memoria (OOM) en la máquina de 7 GB al construir bloques de 20 o más qubits; en el JSON aparecen como `error:IndexError` y en el artículo como «out of memory». En una máquina con más memoria pueden acabar en el límite de entradas en lugar de por OOM.
-- En E5, el caso de fidelidad N = 20, α = 1 superó el límite de 5 GB impuesto al proceso y detuvo el bucle de fidelidad (24 casos completados).
-- Los tiempos dependen de la máquina; los resultados estructurales (componentes, entradas y viabilidad) no.
+- Seven E1/E2 runs ran out of memory (OOM) on the 7 GB VM while building blocks of 20 or more qubits; they appear as `error:IndexError` in the JSON output and are reported as "out of memory" in the paper. On a machine with more RAM, they may hit the entry-count limit instead.
+- In E5, the N = 20, α = 1 fidelity case exceeded the 5 GB process limit and stopped the fidelity loop (24 cases completed).
+- Wall-clock times depend on hardware; structural metrics (connected components, entry counts, and feasibility) do not.
 
-## 4. Resultados principales (para contrastar)
+## 4. Main Results (for Reference)
 
-- E1: en las 78 ejecuciones completadas, componentes de la forma normal = componentes del grafo de interacción; entradas = Σ 2(2^k − k − 1) con error ≤ 2,4 %.
-- E2: la predicción por instancia (entradas predichas ≤ 3·10⁵) acierta 125/125.
-- E3: T(N) ∝ N^2,1–2,2; N = 10⁴, α = 0,2: 250–375 s, ≤ 234 MB.
-- E4: CX, CZ y CH dan las mismas componentes y entradas; tiempos medianos (N = 10³, α = 0,3): 14,0 / 7,9 / 9,4 s.
-- E5: con pares aleatorios, DDSIM supera 60 s desde 30–40 qubits y Aer MPS desde 100; Spheric, 2,2 s con 10³ qubits. En 1D, MPS y DDSIM son más rápidos.
-- E6: fidelidad 1 − F < 10⁻¹⁴ (N ≤ 20); circuito + inverso: error ≤ 1,5·10⁻⁷ rad (amplitud) y ≤ 9·10⁻⁶ rad (fase); quedan entradas residuales ≤ 3·10⁻⁷ rad sin eliminar.
+- E1: across all 78 completed runs, normal-form components match the interaction graph components; entry count = Σ 2(2^k − k − 1) within ≤ 2.4% error.
+- E2: the per-instance criterion (predicted entries ≤ 3 × 10⁵) achieves 125/125 accuracy.
+- E3: T(N) ∝ N^(2.1–2.2); at N = 10⁴, α = 0.2: 250–375 s, ≤ 234 MB.
+- E4: CX, CZ, and CH yield identical components and entry counts; median runtimes (N = 10³, α = 0.3): 14.0 / 7.9 / 9.4 s.
+- E5: on random qubit pairs, DDSIM exceeds the 60 s timeout starting at 30–40 qubits and Aer MPS at 100 qubits; Spheric takes 2.2 s at 10³ qubits. On 1D topologies, MPS and DDSIM are faster.
+- E6: infidelity 1 − F < 10⁻¹⁴ (N ≤ 20); circuit + inverse: error ≤ 1.5 × 10⁻⁷ rad (amplitude) and ≤ 9 × 10⁻⁶ rad (phase), leaving unpruned residual entries ≤ 3 × 10⁻⁷ rad.
 
-## 5. Otros avisos
+## 5. Additional Notes
 
-- `spheric/experiments/clifford/exp10_sonda_aer.py` contiene una ruta absoluta (`/home/claude/spheric/...`) de la máquina original; hay que ajustarla para ejecutarlo.
-- El borrador del artículo (`paper/`) aún no tiene resumen, introducción, sección 8 ni agradecimientos.
+- `spheric/experiments/clifford/exp10_sonda_aer.py` contains a hardcoded path (`/home/claude/spheric/...`) from the original machine and must be updated before running.
+- The paper draft (`paper/`) does not yet include the abstract, introduction, Section 8, or acknowledgments.
